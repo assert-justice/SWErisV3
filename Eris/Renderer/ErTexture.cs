@@ -6,14 +6,16 @@ namespace Eris.Renderer;
 public class ErTexture
 {
     public readonly nint Handle;
+    public readonly nint SurfaceHandle;
     public readonly ErVec2 Size;
     public readonly string? Filepath;
-    private ErTexture(nint handle, string? filepath = null)
+    private ErTexture(nint handle, string? filepath = null, nint surfaceHandle = 0)
     {
         Handle = handle;
         Filepath = filepath;
         SDL.GetTextureSize(Handle, out float w, out float h);
         Size = new(w, h);
+        SurfaceHandle = surfaceHandle;
     }
     public static bool TryGetPaletteHandles(out nint[] palletHandles, string filepath)
     {
@@ -57,8 +59,8 @@ public class ErTexture
     {
         texture = default!;
         if(ErEngine.Renderer is null) return false;
-        if(!ErEngine.Renderer.TextureManager.TryGetTexture(filepath, out nint handle)) return false;
-        texture = new(handle, filepath);
+        if(!ErEngine.Renderer.TextureManager.TryGetTexture(filepath, out nint handle, out nint surfaceHandle)) return false;
+        texture = new(handle, filepath, surfaceHandle);
         return true;
     }
     public static bool TryFromPath(string filepath, out ErTexture texture, out nint surfaceHandle)
@@ -67,15 +69,15 @@ public class ErTexture
         surfaceHandle = default;
         if(ErEngine.Renderer is null) return false;
         if(!ErEngine.Renderer.TextureManager.TryGetTexture(filepath, out nint textureHandle, out surfaceHandle)) return false;
-        texture = new(textureHandle, filepath);
+        texture = new(textureHandle, filepath, surfaceHandle);
         return true;
     }
     public static bool TryFromPath(string filepath, nint paletteHandle, out ErTexture texture)
     {
         texture = default!;
         if(ErEngine.Renderer is null) return false;
-        if(!ErEngine.Renderer.TextureManager.TryGetTextureWithPalette(filepath, paletteHandle, out nint handle)) return false;
-        texture = new(handle, filepath);
+        if(!ErEngine.Renderer.TextureManager.TryGetTextureWithPalette(filepath, paletteHandle, out nint handle, out nint surfaceHandle)) return false;
+        texture = new(handle, filepath, surfaceHandle);
         return true;
     }
     public void Cleanup()

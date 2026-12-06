@@ -3,6 +3,7 @@
   <ItemGroup>
     <ProjectReference Include="..\Eris\Eris.csproj" />
     <ProjectReference Include="..\ErisPhysics2D\ErisPhysics2D.csproj" />
+    <ProjectReference Include="..\AsepriteDotNet\AsepriteDotNet.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

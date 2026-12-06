@@ -39,6 +39,7 @@ internal class ErTextureManager
     private readonly Dictionary<string, nint> TextureLookup = [];
     private readonly Dictionary<string, Dictionary<nint, nint>> TexturePaletteLookup = [];
     private readonly List<nint> OrphanTextures = [];
+    private readonly List<nint> OrphanSurfaces = [];
     private readonly Dictionary<string, nint> SurfaceLookup = [];
     private readonly Dictionary<string, Dictionary<nint, nint>> SurfacePaletteLookup = [];
     private readonly Dictionary<int[], nint> PaletteLookup = new(new PaletteEqualityComparer());
@@ -139,16 +140,17 @@ internal class ErTextureManager
         TextureLookup.Add(filepath, textureHandle);
         return true;
     }
-    public bool TryGetTextureWithPalette(string filepath, nint paletteHandle, out nint textureHandle)
+    public bool TryGetTextureWithPalette(string filepath, nint paletteHandle, out nint textureHandle, out nint surfaceHandle)
     {
         textureHandle = default;
+        surfaceHandle = default;
         if(!TexturePaletteLookup.TryGetValue(filepath, out var lookup))
         {
             lookup = [];
             TexturePaletteLookup.Add(filepath, lookup);
         }
         if(lookup.TryGetValue(paletteHandle, out textureHandle)) return true;
-        if(!TryGetSurfaceWithPalette(filepath, paletteHandle, out nint surfaceHandle)) return false;
+        if(!TryGetSurfaceWithPalette(filepath, paletteHandle, out surfaceHandle)) return false;
         textureHandle = SDL.CreateTextureFromSurface(RendererHandle, surfaceHandle);
         if(textureHandle == 0) return false;
         lookup.Add(paletteHandle, textureHandle);
