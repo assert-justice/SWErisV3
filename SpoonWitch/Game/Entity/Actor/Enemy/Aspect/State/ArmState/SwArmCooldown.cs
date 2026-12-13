@@ -15,6 +15,8 @@ public class SwArmCooldown: SwAspectArmState
     {
         base.Update(dt);
         Arm.SetTarget(Entity.Position);
+        double len = MaxSpineLength * (1-Clock.Progress);
+        Arm.SetSpineLength(len);
         if(!Clock.IsRunning) StateM.SetState("awake");
     }
 }

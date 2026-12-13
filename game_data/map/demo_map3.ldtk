@@ -3712,10 +3712,7 @@
 							"defUid": 28,
 							"px": [288,160],
 							"fieldInstances": [
-								{ "__identifier": "default", "__type": "Bool", "__value": true, "__tile": null, "defUid": 30, "realEditorValues": [{
-									"id": "V_Bool",
-									"params": [ true ]
-								}] },
+								{ "__identifier": "default", "__type": "Bool", "__value": false, "__tile": null, "defUid": 30, "realEditorValues": [null] },
 								{ "__identifier": "property_overrides_json", "__type": "String", "__value": null, "__tile": null, "defUid": 45, "realEditorValues": [] }
 							],
 							"__worldX": 928,
@@ -11990,9 +11987,9 @@
 							"defUid": 28,
 							"px": [288,288],
 							"fieldInstances": [
-								{ "__identifier": "default", "__type": "Bool", "__value": false, "__tile": null, "defUid": 30, "realEditorValues": [{
+								{ "__identifier": "default", "__type": "Bool", "__value": true, "__tile": null, "defUid": 30, "realEditorValues": [{
 									"id": "V_Bool",
-									"params": [ false ]
+									"params": [ true ]
 								}] },
 								{ "__identifier": "property_overrides_json", "__type": "String", "__value": null, "__tile": null, "defUid": 45, "realEditorValues": [] }
 							],

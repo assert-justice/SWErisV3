@@ -89,6 +89,13 @@ public class SwTentacleComponent: SwComponent
             spine.Vector = ErVec2.Down * 4;
         }
     }
+    public void SetSpineLength(double length)
+    {
+        foreach (var spine in Spines)
+        {
+            spine.Length = length;
+        }
+    }
     private (ErVec2 direction, double length) GetTipDirLen(ErVec2 diff)
     {
         // Todo: take another pass at constraints

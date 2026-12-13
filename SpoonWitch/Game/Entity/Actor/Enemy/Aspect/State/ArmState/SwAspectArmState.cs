@@ -22,6 +22,7 @@ public abstract class SwAspectArmState: SwState<SwAspect>
     Dying
     Dead
     */
+    public const double MaxSpineLength = 4;
     protected SwTentacleComponent Arm = null!;
     protected SwArmStateMachine StateM = null!;
     // {
@@ -67,6 +68,7 @@ public abstract class SwAspectArmState: SwState<SwAspect>
             new SwArmAwake(),
             new SwArmAttacking(),
             new SwArmCooldown(),
+            new SwArmWindup(),
             // new SwAspectAsleep(),
             // new SwAspectWake(),
             // new SwAspectDead(),

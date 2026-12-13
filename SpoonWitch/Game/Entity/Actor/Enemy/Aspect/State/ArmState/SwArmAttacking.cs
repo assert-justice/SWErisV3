@@ -20,7 +20,9 @@ public class SwArmAttacking: SwAspectArmState
     {
         base.BeginState(lastState);
         Arm.SetTarget(GetTarget());
-        Arm.TipSpeed = Entity.BaseArmSpeed * 3;
+        Arm.TipSpeed = Entity.BaseArmSpeed;
+        Arm.SetSpineLength(MaxSpineLength);
+        Arm.SetSpineLength(MaxSpineLength);
     }
     public override void Update(double dt)
     {

@@ -32,7 +32,7 @@ public class SwArmAwake: SwAspectArmState
         // }
         if(StateM.VisionArea.Area.OverlappingCount > 0)
         {
-            StateM.SetState("attacking");
+            StateM.SetState("windup");
         }
         else if(!Clock.IsRunning) SetTarget();
     }
