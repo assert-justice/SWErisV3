@@ -22,7 +22,6 @@ public class SwApp : IErApp
     public const int HUD_HEIGHT = 40;
     public static readonly ErVec2 ScreenSize = new(INTERNAL_WIDTH, INTERNAL_HEIGHT);
     public static readonly ErVec2 CameraSize = new(INTERNAL_WIDTH, INTERNAL_HEIGHT - HUD_HEIGHT);
-    public static readonly SwAseLoader AseLoader = new();
     private SwGame? Game;
     private bool GameSavingEnabled = false;
     private bool SettingSavingEnabled = true;
@@ -69,7 +68,6 @@ public class SwApp : IErApp
             ErEngine.LogError("initialization failed");
             return;
         }
-        AseLoader.TryLoadAnim(out var anim, Path.Join(SwData.DataPath, "entities/actors/player/images/bella.aseprite"), "idle_d_2h");
         MenuInput.SetProfileAll(SwData.Settings.Get("input_binds"));
     }
     private bool TryInit()

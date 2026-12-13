@@ -1,5 +1,4 @@
 <Solution>
-  <Project Path="AsepriteDotNet/AsepriteDotNet.csproj" />
   <Project Path="Eris/Eris.csproj" />
   <Project Path="ErisEcs/ErisEcs.csproj" />
   <Project Path="ErisMath/ErisMath.csproj" />
