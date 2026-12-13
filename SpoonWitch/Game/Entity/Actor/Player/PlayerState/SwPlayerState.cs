@@ -276,7 +276,7 @@ public abstract class SwPlayerState : SwState<SwPlayer>
         public override void Update(double dt)
         {
             base.Update(dt);
-            if(Controls.DodgeJustDown) StateMachine.SetState("default");
+            if(Controls.UiConfirmJustDown || Controls.UiCancelJustDown) StateMachine.SetState("default");
         }
     }
     public static SwStateMachine<SwPlayer> GetStateMachine(SwPlayer parent, string name)

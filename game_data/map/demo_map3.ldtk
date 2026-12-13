@@ -2468,10 +2468,7 @@
 			"enumTags": [],
 			"customData": [],
 			"savedSelections": [],
-			"cachedPixelData": {
-				"opaqueTiles": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-				"averageColors": "9525000095250000952500009525000095250000952502040000020400000204000000000000000000000000952500009525000095250000952500009525000095250204000002040000020400000000000000000000000085250000852500008525000085250000852500008525020400000204000002040000000000000000000000008525000085250000852500008525000085250000852502040000020400000204000000000000000000000000852600008526000085260000852500008525000085250204000002040000020400000000000000000000000085260000852600008526000085250000852500008525"
-			}
+			"cachedPixelData": null
 		},
 		{
 			"__cWid": 1,
@@ -2931,7 +2928,7 @@
 								{ "__identifier": "on_enter_json", "__type": "String", "__value": "{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"0ee670f0-bde0-11f1-9fad-c3e99007973a\"\n}", "__tile": null, "defUid": 17, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"{\\n  \"verb\":\"map_bollard_disable\",\\n  \"iid\":\"0ee670f0-bde0-11f1-9fad-c3e99007973a\"\\n}"
+										"{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"0ee670f0-bde0-11f1-9fad-c3e99007973a\"\n}"
 									]
 								}] },
 								{ "__identifier": "mask", "__type": "Int", "__value": 4, "__tile": null, "defUid": 92, "realEditorValues": [] },
@@ -2957,7 +2954,7 @@
 								{ "__identifier": "on_enter_json", "__type": "String", "__value": "{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\": \"11b9dc40-bde0-11f1-9fad-8d272ce4b561\"\n}", "__tile": null, "defUid": 17, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"{\\n  \"verb\":\"map_bollard_disable\",\\n  \"iid\": \"11b9dc40-bde0-11f1-9fad-8d272ce4b561\"\\n}"
+										"{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\": \"11b9dc40-bde0-11f1-9fad-8d272ce4b561\"\n}"
 									]
 								}] },
 								{ "__identifier": "mask", "__type": "Int", "__value": 4, "__tile": null, "defUid": 92, "realEditorValues": [] },
@@ -3013,7 +3010,7 @@
 								{ "__identifier": "text", "__type": "String", "__value": "You can press Left Bumper/L1 to dodge!\nWhile your feet are off the ground you\nare immune to damage! It's best not to\nask how this works...", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"You can press Left Bumper/L1 to dodge!\\nWhile your feet are off the ground you\\nare immune to damage! It's best not to\\nask how this works..."
+										"You can press Left Bumper/L1 to dodge!\nWhile your feet are off the ground you\nare immune to damage! It's best not to\nask how this works..."
 									]
 								}] }
 							],
@@ -4364,7 +4361,7 @@
 								}] },
 								{ "__identifier": "text", "__type": "String", "__value": "You picked up your spoon!\nYou can use it to smash these pots!\nGet smashing!", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["You picked up your spoon!\\nYou can use it to smash these pots!\\nGet smashing!"]
+									"params": ["You picked up your spoon!\nYou can use it to smash these pots!\nGet smashing!"]
 								}] }
 							],
 							"__worldX": 864,
@@ -6422,7 +6419,7 @@
 								}] },
 								{ "__identifier": "text", "__type": "String", "__value": "Two Gates.\nA test of accuracy.", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["Two Gates.\\nA test of accuracy."]
+									"params": ["Two Gates.\nA test of accuracy."]
 								}] }
 							],
 							"__worldX": 896,
@@ -6447,7 +6444,7 @@
 								}] },
 								{ "__identifier": "text", "__type": "String", "__value": "Two Paths.\nA test of strength.", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["Two Paths.\\nA test of strength."]
+									"params": ["Two Paths.\nA test of strength."]
 								}] }
 							],
 							"__worldX": 992,
@@ -8217,7 +8214,7 @@
 								{ "__identifier": "on_enter_json", "__type": "String", "__value": "{\n  \"verb\":\"map_bollard_enable\",\n  \"iid\":\"547923c0-bde0-11f1-907f-6ffdbf4a8564\"\n}", "__tile": null, "defUid": 17, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"{\\n  \"verb\":\"map_bollard_enable\",\\n  \"iid\":\"547923c0-bde0-11f1-907f-6ffdbf4a8564\"\\n}"
+										"{\n  \"verb\":\"map_bollard_enable\",\n  \"iid\":\"547923c0-bde0-11f1-907f-6ffdbf4a8564\"\n}"
 									]
 								}] },
 								{ "__identifier": "mask", "__type": "Int", "__value": 4, "__tile": null, "defUid": 92, "realEditorValues": [] },
@@ -8288,7 +8285,7 @@
 								{ "__identifier": "on_break_json", "__type": "String", "__value": "{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"3af8ce90-bde0-11f1-907f-a34f6a078709\"\n}", "__tile": null, "defUid": 129, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"{\\n  \"verb\":\"map_bollard_disable\",\\n  \"iid\":\"3af8ce90-bde0-11f1-907f-a34f6a078709\"\\n}"
+										"{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"3af8ce90-bde0-11f1-907f-a34f6a078709\"\n}"
 									]
 								}] },
 								{ "__identifier": "class", "__type": "String", "__value": "spawner", "__tile": null, "defUid": 130, "realEditorValues": [] },
@@ -8314,7 +8311,7 @@
 								{ "__identifier": "on_break_json", "__type": "String", "__value": "{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"3c76bc00-bde0-11f1-907f-8b5ddd80e214\"\n}", "__tile": null, "defUid": 129, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"{\\n  \"verb\":\"map_bollard_disable\",\\n  \"iid\":\"3c76bc00-bde0-11f1-907f-8b5ddd80e214\"\\n}"
+										"{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"3c76bc00-bde0-11f1-907f-8b5ddd80e214\"\n}"
 									]
 								}] },
 								{ "__identifier": "class", "__type": "String", "__value": "spawner", "__tile": null, "defUid": 130, "realEditorValues": [] },
@@ -8343,7 +8340,7 @@
 								}] },
 								{ "__identifier": "text", "__type": "String", "__value": "Destroy the targets to\nenter the next room!", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["Destroy the targets to\\nenter the next room!"]
+									"params": ["Destroy the targets to\nenter the next room!"]
 								}] }
 							],
 							"__worldX": -160,
@@ -8494,7 +8491,7 @@
 								{ "__identifier": "text", "__type": "String", "__value": "Right stick to aim, once your shot\nis charged, right bumper/R1 to fire!\nYou can reload at the checkpoint!", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"Right stick to aim, once your shot\\nis charged, right bumper/R1 to fire!\\nYou can reload at the checkpoint!"
+										"Right stick to aim, once your shot\nis charged, right bumper/R1 to fire!\nYou can reload at the checkpoint!"
 									]
 								}] }
 							],
@@ -9406,7 +9403,24 @@
 					"seed": 1425940,
 					"overrideTilesetUid": null,
 					"gridTiles": [],
-					"entityInstances": []
+					"entityInstances": [
+						{
+							"__identifier": "bollard",
+							"__grid": [9,-1],
+							"__pivot": [0,0],
+							"__tags": [],
+							"__tile": { "tilesetUid": 145, "x": 0, "y": 0, "w": 32, "h": 32 },
+							"__smartColor": "#2CE8F5",
+							"iid": "92e85c50-e4f0-11f1-bdc5-6f52cb203c40",
+							"width": 64,
+							"height": 64,
+							"defUid": 146,
+							"px": [288,-32],
+							"fieldInstances": [{ "__identifier": "start_up", "__type": "Bool", "__value": true, "__tile": null, "defUid": 149, "realEditorValues": [] }],
+							"__worldX": 928,
+							"__worldY": -2272
+						}
+					]
 				},
 				{
 					"__identifier": "entities",
@@ -9453,7 +9467,12 @@
 								{ "__identifier": "property_overrides_json", "__type": "String", "__value": null, "__tile": null, "defUid": 12, "realEditorValues": [] },
 								{ "__identifier": "max_uses", "__type": "Int", "__value": 1, "__tile": null, "defUid": 50, "realEditorValues": [] },
 								{ "__identifier": "is_passive", "__type": "Bool", "__value": false, "__tile": null, "defUid": 119, "realEditorValues": [null] },
-								{ "__identifier": "on_defeat_json", "__type": "String", "__value": null, "__tile": null, "defUid": 150, "realEditorValues": [] }
+								{ "__identifier": "on_defeat_json", "__type": "String", "__value": "{\n  \"verb\": \"map_bollard_disable\",\n  \"iid\": \"92e85c50-e4f0-11f1-bdc5-6f52cb203c40\"\n}", "__tile": null, "defUid": 150, "realEditorValues": [{
+									"id": "V_String",
+									"params": [
+										"{\\n  \"verb\": \"map_bollard_disable\",\\n  \"iid\": \"92e85c50-e4f0-11f1-bdc5-6f52cb203c40\"\\n}"
+									]
+								}] }
 							],
 							"__worldX": 1264,
 							"__worldY": -1936
@@ -11292,7 +11311,7 @@
 								}] },
 								{ "__identifier": "text", "__type": "String", "__value": "A spoon witch is you!\nPress Up on the D-Pad\nto victory dance!", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["A spoon witch is you!\\nPress Up on the D-Pad\\nto victory dance!"]
+									"params": ["A spoon witch is you!\nPress Up on the D-Pad\nto victory dance!"]
 								}] }
 							],
 							"__worldX": 928,
@@ -12603,7 +12622,7 @@
 								}] },
 								{ "__identifier": "text", "__type": "String", "__value": "A slume and a knight...\na forbidden love.", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["A slume and a knight...\\na forbidden love."]
+									"params": ["A slume and a knight...\na forbidden love."]
 								}] }
 							],
 							"__worldX": 1376,
@@ -13247,7 +13266,7 @@
 								{ "__identifier": "on_defeat_json", "__type": "String", "__value": "{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"ea932020-bde0-11f1-907f-692e51a6be29\"\n}", "__tile": null, "defUid": 150, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"{\\n  \"verb\":\"map_bollard_disable\",\\n  \"iid\":\"ea932020-bde0-11f1-907f-692e51a6be29\"\\n}"
+										"{\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"ea932020-bde0-11f1-907f-692e51a6be29\"\n}"
 									]
 								}] }
 							],
@@ -13886,7 +13905,7 @@
 								{ "__identifier": "on_enter_json", "__type": "String", "__value": "[\n  {\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"a36a3d20-bde0-11f1-907f-f5ba9bd369bc\"\n  },\n  {\n    \"verb\":\"map_bollard_disable\",\n    \"iid\":\"547923c0-bde0-11f1-907f-6ffdbf4a8564\"\n  },\n  {\n    \"verb\":\"map_bollard_disable\",\n    \"iid\":\"861769e0-bde0-11f1-907f-0778ce6fb566\"\n  }\n  ]", "__tile": null, "defUid": 17, "realEditorValues": [{
 									"id": "V_String",
 									"params": [
-										"[\\n  {\\n  \"verb\":\"map_bollard_disable\",\\n  \"iid\":\"a36a3d20-bde0-11f1-907f-f5ba9bd369bc\"\\n  },\\n  {\\n    \"verb\":\"map_bollard_disable\",\\n    \"iid\":\"547923c0-bde0-11f1-907f-6ffdbf4a8564\"\\n  },\\n  {\\n    \"verb\":\"map_bollard_disable\",\\n    \"iid\":\"861769e0-bde0-11f1-907f-0778ce6fb566\"\\n  }\\n  ]"
+										"[\n  {\n  \"verb\":\"map_bollard_disable\",\n  \"iid\":\"a36a3d20-bde0-11f1-907f-f5ba9bd369bc\"\n  },\n  {\n    \"verb\":\"map_bollard_disable\",\n    \"iid\":\"547923c0-bde0-11f1-907f-6ffdbf4a8564\"\n  },\n  {\n    \"verb\":\"map_bollard_disable\",\n    \"iid\":\"861769e0-bde0-11f1-907f-0778ce6fb566\"\n  }\n  ]"
 									]
 								}] },
 								{ "__identifier": "mask", "__type": "Int", "__value": 4, "__tile": null, "defUid": 92, "realEditorValues": [] },
@@ -14812,9 +14831,7 @@
 								}] },
 								{ "__identifier": "text", "__type": "String", "__value": "The bravest will fight\nand the meekest will flee,\neither solution is acceptable.", "__tile": null, "defUid": 140, "realEditorValues": [{
 									"id": "V_String",
-									"params": [
-										"The bravest will fight\\nand the meekest will flee,\\neither solution is acceptable."
-									]
+									"params": ["The bravest will fight\nand the meekest will flee,\neither solution is acceptable."]
 								}] }
 							],
 							"__worldX": 1952,
