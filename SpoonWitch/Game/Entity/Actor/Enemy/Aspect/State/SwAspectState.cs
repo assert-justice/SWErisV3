@@ -54,6 +54,7 @@ public abstract class SwAspectState: SwState<SwAspect>
             new SwAspectStationary(),
             new SwAspectWandering(),
             new SwAspectUproot(),
+            new SwAspectChasing(),
         ]);
     }
 }
